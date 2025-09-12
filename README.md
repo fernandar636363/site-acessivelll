@@ -1,1 +1,14 @@
-# site-acessivelll![lossy-page1-640px-Os_Mutantes_2 tif (1)](https://github.com/user-attachments/assets/00ed8ec4-39f8-4fc7-a1ad-65850073c034)
+# Site acessível sobre Tropicália
+# Sobre
+Refatoração de um site implementando recursos de acessibilidade no html, css e JS.
+## Recursos de acessibilidade
+- Atributos aria
+- alt
+- tab-index
+- menu de acessibilidade
+## Tecnologias utilizadas
+- Bootstrap
+- ScrollRevealjs
+- HTML
+- CSS
+- JS
